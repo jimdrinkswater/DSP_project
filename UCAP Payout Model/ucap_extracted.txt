@@ -1,0 +1,274 @@
+User-Centric Attention Payout (UCAP)
+Royalty Distribution Model Specification v1.0
+Status
+Approved Concept (Pre-MVP)
+Last Updated
+June 2026
+1. Overview
+User-Centric Attention Payout (UCAP) is a royalty distribution model designed to ensure that a subscriber’s payment is distributed only to artists they actually listen to.
+Unlike traditional pro-rata streaming economics, where all subscription revenue is pooled globally and distributed based on total platform-wide streams, UCAP allocates each subscriber’s contribution according to their individual listening behavior.
+The goal is to create a more transparent, artist-friendly, and listener-aligned royalty ecosystem.
+2. Core Principles
+UCAP is built on four principles:
+Principle 1 — User Money Follows User Attention
+A subscriber’s payment should only benefit artists that subscriber actually listens to.
+Principle 2 — Reach Has Value
+An artist should receive value from attracting new listeners, even if those listeners only consume a song once.
+Principle 3 — Loyalty Has Value
+Repeat listening should create additional value, but should not be infinitely exploitable.
+Principle 4 — Transparency First
+Every subscriber should be able to see exactly where their money goes.
+3. Revenue Distribution Flow
+Subscription Revenue
+Example:
+Monthly Subscription
+Rp50,000
+Platform Fee
+Platform Fee
+15%
+Example:
+Rp50,000 × 15%
+= Rp7,500
+Artist Pool
+Artist Pool
+85%
+Example:
+Rp50,000 × 85%
+= Rp42,500
+This Artist Pool is the total amount available for royalty distribution from that subscriber.
+4. Attention-Based Distribution
+UCAP distributes royalties using Attention Credits (AC).
+Attention Credits represent measurable listener attention.
+5. Valid Listen Rules
+Not every play generates royalties.
+A play must qualify as a Valid Listen.
+Tracks Under 5 Minutes
+A listener must consume at least:
+70% of track duration
+to qualify.
+Example:
+Track Length: 4 minutes
+Minimum Listening Time Required:
+2 minutes 48 seconds
+Tracks Over 5 Minutes
+A listener must consume at least:
+3 minutes
+to qualify.
+Example:
+Track Length: 8 minutes
+Minimum Listening Time Required:
+3 minutes
+Invalid Plays
+Examples:
+Accidental clicks
+Immediate skips
+Autoplay abandonment
+Short-duration bot traffic
+Invalid Plays generate:
+0 Attention Credits
+6. Attention Credit Formula
+Every Valid Listen generates Attention Credits.
+Formula:
+Attention Credit (AC)
+= Base Credit + Time Bonus
+Base Credit
+Every Valid Listen:
+1.0 AC
+Time Bonus
+Time Bonus
+= Listening Minutes × 0.1
+Maximum Bonus:
++1.0 AC
+Examples
+3 Minute Song
+Base:
+1.0
+Bonus:
+0.3
+Total:
+1.3 AC
+4 Minute Song
+Base:
+1.0
+Bonus:
+0.4
+Total:
+1.4 AC
+10 Minute Song
+Base:
+1.0
+Bonus:
+1.0 (capped)
+Total:
+2.0 AC
+7. Repeat Listening Decay
+To prevent artificial stream farming and reward audience breadth over repetition, Attention Credits decrease for repeated listens from the same listener to the same artist.
+Decay applies:
+Per User Per Artist Per Month
+Decay Schedule
+Listen Number
+Credit Multiplier
+1
+100%
+2
+50%
+3
+30%
+4
+20%
+5+
+10%
+Example
+Track generates:
+1.4 AC
+User listens 5 times.
+Calculation:
+1st Listen
+1.4 × 100%
+= 1.40
+2nd Listen
+1.4 × 50%
+= 0.70
+3rd Listen
+1.4 × 30%
+= 0.42
+4th Listen
+1.4 × 20%
+= 0.28
+5th Listen
+1.4 × 10%
+= 0.14
+Total
+2.94 AC
+instead of
+7.00 AC
+without decay.
+8. Monthly Unique Listener Definition
+A Monthly Unique Listener is counted when:
+A listener generates at least one Valid Listen for an artist during a calendar month.
+Examples:
+Valid Listen
+→ Counts as Monthly Unique Listener
+Invalid Listen
+→ Does Not Count
+This ensures that audience reach remains measurable and valuable.
+9. User-Level Attention Pool
+Each subscriber maintains an independent Artist Pool.
+Attention Credits are calculated only within that subscriber’s listening history.
+No global stream pool exists.
+Example
+Subscriber Artist Pool
+Rp42,500
+Listening Activity
+Artist
+Attention Credits
+Artist A
+20
+Artist B
+10
+Artist C
+10
+Total AC
+40
+10. Attention Share Calculation
+Artist Share
+=
+Artist AC ÷ Total Subscriber AC
+Artist A
+20 ÷ 40
+= 50%
+Artist B
+10 ÷ 40
+= 25%
+Artist C
+10 ÷ 40
+= 25%
+11. Royalty Distribution
+Royalty
+=
+Artist Share × Subscriber Artist Pool
+Subscriber Artist Pool
+Rp42,500
+Artist A
+50%
+×
+Rp42,500
+=
+Rp21,250
+Artist B
+25%
+×
+Rp42,500
+=
+Rp10,625
+Artist C
+25%
+×
+Rp42,500
+=
+Rp10,625
+12. Edge Cases
+Single Listener
+One subscriber listens to one song once and completes a Valid Listen.
+Result:
+Artist receives 100% of that subscriber’s Artist Pool allocation.
+Viral Artist
+1,000 listeners each complete one Valid Listen.
+Result:
+Artist receives value from all 1,000 listeners.
+Reach is rewarded.
+Superfan Listener
+One listener repeatedly consumes an artist.
+Result:
+Additional value is generated through repeat listening, but diminished by decay.
+Loyalty is rewarded without enabling abuse.
+Bot/Farm Attempts
+Artificial replay activity encounters:
+Valid Listen requirements
+Attention decay
+User-centric distribution
+making exploitation significantly harder than traditional stream-count systems.
+13. Transparency Layer
+Subscribers can view:
+Monthly Artist Contributions
+Artist Allocation Breakdown
+Total Creator Support Amount
+Supported Artists List
+Example:
+This Month Your Subscription Supported:
+Artist A → Rp21,250
+Artist B → Rp10,625
+Artist C → Rp10,625
+Total Artist Contributions:
+Rp42,500
+14. Strategic Differentiation
+Traditional DSP Model:
+User Payment
+→ Global Pool
+→ Distributed by Global Stream Share
+UCAP Model:
+User Payment
+→ Personal Artist Pool
+→ Distributed by Individual Listener Attention
+15. Key Advantages
+Listener Benefits
+Transparent contribution tracking
+Greater sense of artist support
+Direct impact visibility
+Artist Benefits
+Better alignment with actual audience
+Reach and loyalty both rewarded
+Reduced dependence on platform-wide popularity
+Platform Benefits
+Strong differentiation from traditional DSPs
+Transparency-driven brand positioning
+Foundation for artist-listener relationship features
+16. Future Iteration Areas
+Not included in v1.0:
+Support Actions (Save, Follow, Playlist Add, Share)
+Artist Support Pools
+Community Contribution Mechanics
+Creator Membership Systems
+Fan Patronage Layers
+These may be introduced in future versions while preserving the core User-Centric Attention Payout architecture.
+End of Document
