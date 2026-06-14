@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" data-grid="on">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>STRUM Design System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="mark" href="#overview" aria-label="STRUM home"></a>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="#tokens">TOKENS [↗]</a>
+        <a href="#typography">TYPE [↗]</a>
+        <a href="#components">COMPONENTS [↗]</a>
+        <a href="#layout">LAYOUT [↗]</a>
+        <a href="#interactions">INTERACTIONS [↗]</a>
+      </nav>
+      <button class="iconlink" type="button" data-grid-toggle aria-pressed="true">GRID [⌄]</button>
+      <a class="buy" href="#components">REVIEW NOW</a>
+    </header>
+
+    <aside class="rail" aria-hidden="true">
+      <span>STRUM</span>
+      <span>0.1.0</span>
+      <span>FOUNDATION RELAY</span>
+      <span>27 9 4</span>
+    </aside>
+
+    <main>
+      <section class="hero" id="overview">
+        <div class="sig">MARATHON REFERENCE EXTRACTION //</div>
+        <h1>STRUM<br />BASE SYSTEM</h1>
+        <p>
+          A constrained first pass from the supplied screenshots: black operating surfaces,
+          acid-lime command areas, white technical rules, monospaced labels, block display
+          headlines, and hard-edged interface components.
+        </p>
+      </section>
+
+      <section class="band split" id="tokens">
+        <div>
+          <p class="eyebrow">AVAILABLE TOKENS //</p>
+          <h2>Foundations Visible In Reference</h2>
+        </div>
+        <div class="token-grid">
+          <article><span class="swatch black"></span><b>core.black</b><em>#000000</em></article>
+          <article><span class="swatch white"></span><b>core.white</b><em>#ffffff</em></article>
+          <article><span class="swatch acid"></span><b>core.acid</b><em>#c9ff35</em></article>
+          <article><span class="swatch panel"></span><b>core.panel</b><em>#181818</em></article>
+          <article><span class="swatch muted"></span><b>text.muted</b><em>#a9a9a9</em></article>
+          <article><span class="swatch line"></span><b>border.line</b><em>#d8d8d8</em></article>
+        </div>
+      </section>
+
+      <section class="band" id="typography">
+        <p class="eyebrow">TYPOGRAPHY RULES //</p>
+        <div class="type-spec">
+          <div>
+            <span>DISPLAY / BLACK / UPPERCASE</span>
+            <strong>FROM THE CREATORS OF HALO AND DESTINY</strong>
+          </div>
+          <div>
+            <span>MONO LABEL / UPPERCASE</span>
+            <p>TAU CETI IV REMAINS A RESTRICTED ZONE. STUDY WHAT'S HERE BEFORE YOU DEPLOY.</p>
+          </div>
+          <div>
+            <span>MICRO DATA / ACID</span>
+            <code>089 875 3 3 2 4 1476280 // RESTRICTED TO CLEARED PERSONNEL</code>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="components">
+        <p class="eyebrow">UI COMPONENTS //</p>
+        <div class="component-layout">
+          <article class="specimen">
+            <h3>Buttons</h3>
+            <div class="stack">
+              <button class="button primary"><span>←</span> ADD</button>
+              <button class="button primary wide">ENTER <span>→</span></button>
+              <button class="button secondary">WATCH ON YOUTUBE ↗</button>
+              <button class="button outline">ALL NEWS ↗</button>
+            </div>
+          </article>
+
+          <article class="specimen">
+            <h3>Form Fields</h3>
+            <div class="form-stack">
+              <label>NAME <b>*</b><input class="input" /></label>
+              <label>LANGUAGE SELECTION //<button class="field field--select" type="button">ENGLISH <span></span></button></label>
+              <label>ACTIVE SOCIAL PLATFORMS <b>*</b><button class="field field--select muted-text" type="button">Select all that apply <span></span></button></label>
+              <label>SOCIAL NETWORK LINKS <b>*</b><div class="input-row"><input class="input" placeholder="https://x.com/..." /><button class="button primary">← ADD</button></div></label>
+            </div>
+          </article>
+
+          <article class="specimen">
+            <h3>Selections</h3>
+            <div class="select-box">
+              <button class="chip">Instagram <i>×</i></button>
+              <button class="chip">Product Review <i>×</i></button>
+              <button class="chip">Developer Interview <i>×</i></button>
+              <span class="pixel-chevron"></span>
+            </div>
+            <label class="check"><input type="checkbox" checked /> I AGREE TO THE <a href="#">TERMS OF SERVICE</a></label>
+            <label class="check"><input type="checkbox" /> I AGREE TO THE <a href="#">CODE OF CONDUCT</a></label>
+          </article>
+
+          <article class="specimen">
+            <h3>Content Cards</h3>
+            <div class="news-row">
+              <a class="news-card" href="#">
+                <div class="media acid-corner"></div>
+                <time>06.09.2026</time>
+                <strong>MARATHON UPDATE 11.01</strong>
+              </a>
+              <a class="news-card is-muted" href="#">
+                <div class="media scan"></div>
+                <time>06.02.2026</time>
+                <strong>SEASON 2 IS NOW LIVE</strong>
+              </a>
+            </div>
+          </article>
+
+          <article class="specimen specimen-wide">
+            <h3>Carousel Tiles</h3>
+            <div class="thumb-row" data-carousel>
+              <button class="thumb is-active"><span class="thumb-img"></span><b>SEASON 2</b><i>＋</i></button>
+              <button class="thumb"><span class="thumb-img blue"></span><b>NEW ZONE: NIGHT MARSH</b><i>＋</i></button>
+              <button class="thumb"><span class="thumb-img green"></span><b>UPGRADE YOUR RUNNER</b><i>＋</i></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="band split" id="layout">
+        <div>
+          <p class="eyebrow">CONTENT LAYOUT //</p>
+          <h2>Observed Page Structures</h2>
+        </div>
+        <div class="matrix">
+          <article><b>Home Hero</b><span>Fixed nav, media-dominant body, acid CTA panel, vertical brand block.</span></article>
+          <article><b>News</b><span>Black gallery field, three-column card row, outline action at top right.</span></article>
+          <article><b>Feature Page</b><span>Full-bleed media with dark copy panel anchored to one side.</span></article>
+          <article><b>Form Page</b><span>Centered column, repeated outline fields, acid side rail, large submit section.</span></article>
+          <article><b>Footer</b><span>Rule-based grid, mono link lists, hazard stripe accent, legal block.</span></article>
+        </div>
+      </section>
+
+      <section class="band" id="interactions">
+        <p class="eyebrow">INTERACTION MODEL //</p>
+        <div class="interaction-grid">
+          <article><b>Navigation</b><span>Links expose outbound intent with bracketed arrow marks.</span></article>
+          <article><b>Dropdowns</b><span>Large acid pixel chevrons signal selectable fields.</span></article>
+          <article><b>Forms</b><span>Required fields use acid asterisks; selected values become removable chips.</span></article>
+          <article><b>Commands</b><span>Arrows sit inside buttons as directional action glyphs.</span></article>
+          <article><b>Carousel</b><span>Active thumbnail flips to white while inactive tiles stay dark.</span></article>
+          <article><b>Footer</b><span>Link clusters sit inside a rigid grid with thin technical borders.</span></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-title">STRUM™</div>
+      <div class="footer-list">
+        <span>(10)</span>
+        <b>SOCIAL MEDIA</b>
+        <a>[↗] DISCORD</a>
+        <a>[↗] TWITCH</a>
+        <a>[↗] INSTAGRAM</a>
+        <a>[X] X</a>
+      </div>
+      <div class="hazard"></div>
+      <div class="footer-list muted-list">
+        <a>[↗] HELP</a>
+        <a>[↗] LEGAL</a>
+        <a>[↗] TERMS OF USE</a>
+        <a>[↗] CREATORS</a>
+      </div>
+      <p>STRUM BASE DESIGN SYSTEM. REFERENCE-DERIVED COMPONENTS ONLY. © 2026.</p>
+    </footer>
+  </body>
+</html>
